@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Algebra</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+    <script src="binaryConversions.js" defer></script>
+    <script src="decimalConversions.js" defer></script>
+    <script src="twoCompliment.js" defer></script>
+    <!-- <script src="octalBinaryMap.js" defer></script> -->
+
+</head>
+<body>
+<h1>Binary Algebra</h1>
+<h2>Coded By Eric Stone</h2>
+<section>
+    <div id="decimalToBinary">
+        <label>Decimal to Binary
+            <input type="number" id="decimalInput" placeholder="Enter decimal number">
+            <button id="decimalToBinaryBtn" class="convertButton">Convert</button>
+            <output id="decimalResult"></output>
+        </label>
+    </div>
+    <div id="decimalToOctal">
+        <label>Decimal to Octal
+            <input type="number" id="decimalToOctalInput" placeholder="Enter decimal number">
+            <button id="decimalToOctalBtn" class="convertButton">Convert</button>
+            <output id="decimalToOctalResult"></output>
+        </label>
+    </div>
+</section>
+<section>
+    <div id="binaryToDecimal">
+        <label>Binary to Decimal
+            <input type="number" id="binaryInput" placeholder="Enter binary number">
+            <button id="binaryToDecimalBtn" class="convertButton">Convert</button>
+            <output id="binaryResult"></output>
+        </label>
+    </div>
+</section>
+<section>
+    <div id="twosCompliment">
+        <label>Twos compliment
+            <input type="number" name="places" id="places" value="8">
+            <input type="number" name="places" id="twosComplimentInput">
+            <button id="twosComplimentBtn" class="convertButton">Convert</button>
+            <output id="twosComplimentResult"></output>
+        </label>
+    </div>
+</section>
+</body>
+</html>

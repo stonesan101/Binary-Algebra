@@ -1,0 +1,28 @@
+body {
+    display: grid;
+    gap: .7rem;
+    background-color: #111;
+color: whitesmoke;
+}
+
+body * {
+    margin: 0;
+}
+div:not(#twosCompliment) > label{
+    display : grid;
+    grid-template-columns: 8rem auto auto 1fr;
+    gap: .5rem;
+}
+#twosCompliment label{
+    display : grid;
+    grid-template-columns: 8rem 2rem 8rem auto 1fr;
+    gap: .5rem;
+}
+section {
+    border: 2px solid white;
+    border-radius: .5rem;
+    margin: 1rem;
+}
+div{
+    margin: .5rem;
+}

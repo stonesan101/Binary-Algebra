@@ -24,7 +24,7 @@ function decimalToBinary(input) {
  * @param {number} int - The integer to convert (e.g., 1305).
  * @returns {Array} An array containing the binary representation as a string and the integer value.
  */
-function intToBinary(int) {
+export function intToBinary(int) {
   let binaryLength = 0;
   let returnStr = "";
   let returnInt = "";

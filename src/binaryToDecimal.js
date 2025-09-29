@@ -32,3 +32,14 @@ binaryToDecimalBtn.addEventListener("click", (e) => {
     e.target.nextElementSibling.value = binaryToDecimal(+e.target.previousElementSibling.value);
     e.target.previousElementSibling.value = "";
 });
+
+const binaryInputs = document.querySelectorAll('#binaryOperations input:not(#places)');
+// Prevent non-binary characters from being entered
+binaryInputs.forEach(input => {
+    input.addEventListener('beforeinput', (e) => {
+        if (e.data && !e.data.match(/[01.]/)) {
+            e.preventDefault();
+        }
+    });
+})
+

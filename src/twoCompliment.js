@@ -1,3 +1,5 @@
+import {binarySubtraction} from "./binarySubtraction.js";
+
 function intToBinary(int) {
     let binaryLength = 0;
     let returnStr = "";
@@ -22,7 +24,7 @@ function intToBinary(int) {
 function twosCompliment(input) {
     const convertedInput = input.replace(/-/, '')
     let numStr = intToBinary(convertedInput)[1]
-    const places = +document.getElementById('places').value ;
+    const places = +document.getElementById('places').value;
     numStr = numStr.padStart(places, '0')
     let invertedStr = ''
     if (input[0] === '-') {
@@ -30,11 +32,11 @@ function twosCompliment(input) {
             invertedStr += numStr[i] === '0' ? '1' : '0'
         }
         invertedStr += ' + 1'
-/*        let remainder = 1
-        let i = places
-        while(true){
-            const num = originalStr[i]
-        }*/
+        /*        let remainder = 1
+                let i = places
+                while(true){
+                    const num = originalStr[i]
+                }*/
     } else {
         invertedStr = numStr
     }
@@ -48,3 +50,8 @@ document.getElementById('twosComplimentBtn').addEventListener("click", (e) => {
 
 console.log(twosCompliment('-5'))
 console.log(twosCompliment('5'))
+
+console.log(binarySubtraction('1010', '0011')); // Should be 111 (10-3=7)
+console.log(binarySubtraction('1100', '1010')); // Should be 10 (12-10=2)
+console.log(binarySubtraction('1111', '0001')); // Should be 1110 (15-1=14)
+console.log(binarySubtraction('1000', '0001')); // Should be 111 (8-1=7)
